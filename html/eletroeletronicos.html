@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/prog.js"defer></script>
+    <title>Eletroeletrônicos</title>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">PSI</div>
+  <nav>
+    <a href="../index.html">Início</a>
+    <a href="./eletroeletronicos.html">Eletroeletrônicos</a>
+    <a href="./sensores.html">Sensores</a>
+    <a href="./grandezas.html">Grandezas Físicas</a>
+  </nav>
+</header>
+
+<section class="video-bg">
+  <div class="secao_inicial">
+          <video autoplay muted loop>
+            <source src="../video/fundo.mp4">
+          </video>
+          <h2>Eletroeletrônicos</h2>
+    </div>
+  </section>
+  <h2>Grandezas Físicas</h2>
+</section>
+
+  <main>
+    <section class="secaoTextoDireita">
+      <div class="secao_imagem">
+        <img src="../img/ardu.jpg" alt="">
+      </div>
+    
+      <div class="secao_conteudo">
+        <h2>O que é o Arduíno?</h2>
+        <p>
+          Arduino é uma plataforma de prototipagem eletrônica de código aberto que combina hardware e software para o desenvolvimento de sistemas interativos, permitindo criar projetos com sensores, atuadores e automação de forma simples e acessível.
+        </p>
+      </div>
+    </section>
+    
+
+      <!-- Seção 2 fotos 2 imagens -->
+    <section class="secao2x2">
+      <h2 class="titulo_secao">Tipos de Entradas no Arduino</h2>
+      
+      <div class="grid_secao">
+
+        <div class="card">
+          <img src="../img/arduino_fundo.jpg" alt="">
+          <div class="secao_conteudo">
+            <h3>Entrada Analógica</h3>
+            <p>
+              Permite ler valores variáveis de tensão, como sensores de luz, temperatura ou potenciômetros.
+              No Arduino, esses valores são convertidos em números (geralmente de 0 a 1023),
+              representando diferentes níveis de intensidade.
+            </p>
+          </div>
+        </div>
+     
+        <div class="card">
+          <img src="../img/arduino.jpg" alt="">
+          <div class="secao_conteudo">
+            <h3>Entrada Digital</h3>
+            <p>
+              Trabalha com dois estados: ligado (HIGH) ou desligado (LOW).
+              É usada em botões, sensores simples e sinais binários,
+              onde só importa se há ou não corrente elétrica.
+            </p>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+    
+    <section class="secaoTextoEsquerda">
+      
+      <!-- secao padrao 2 -->
+      <div class="secao_conteudo">
+        <h2>Escala Analógica no Arduino</h2>
+        <p>
+          No Arduino, as entradas analógicas utilizam um conversor A/D (analógico para digital)
+          que transforma sinais elétricos em valores numéricos de <strong>0 a 1023</strong>.
+          Isso permite medir variações contínuas, como luz, temperatura ou posição.
+        </p>
+        
+        <p>
+          Já as saídas analógicas (PWM) trabalham com valores de <strong>0 a 255</strong>,
+          controlando a intensidade de dispositivos como LEDs e motores por meio de pulsos elétricos.
+        </p>
+        
+        <div class="escala_box">
+          <div>
+            <strong>Entrada:</strong> 0 → 1023
+          </div>
+          <div>
+            <strong>Saída (PWM):</strong> 0 → 255
+          </div>
+        </div>
+      </div>
+      
+      <div class="secao_imagem">
+        <img src="../img/imgArdu.jpg" alt="Arduino leitura analógica">
+      </div>
+      
+    </section>
+    
+    <section class="secaoTextoDireita">
+      <div class="secao_imagem">
+        <img src="../img/sla.png" alt="">
+      </div>
+      <div class="secao_conteudo">
+        <h2>O que é o CLP?</h2>
+        <p>
+          O CLP (Controlador Lógico Programável) é um dispositivo eletrônico utilizado na automação industrial para controlar máquinas e processos de forma automática, substituindo sistemas antigos baseados em relés. Ele funciona recebendo sinais de entrada, processando essas informações por meio de um programa e, em seguida, acionando saídas para executar ações. Um exemplo é o modelo CPU 1214C, da linha Siemens S7-1200, do tipo DC/DC/DC, que indica que sua alimentação é em corrente contínua (DC), suas entradas digitais operam em corrente contínua e suas saídas também são em corrente contínua (transistorizadas). Esse tipo de CLP é amplamente utilizado em sistemas industriais por sua confiabilidade, precisão e capacidade de integração com diferentes sensores e atuadores.
+        </p>
+      </div>
+    </section>
+    
+    <section class="secao2x2">
+      <h2 class="titulo_secao">Tipos de Entradas no CLP</h2>
+      
+      <div class="grid_secao">
+        
+        <div class="card">
+          <img src="../img/CLP2.jpg" alt="">
+          <div class="secao_conteudo">
+            <h3>Entrada Analógica</h3>
+            <p>
+              A entrada analógica no CLP lê valores contínuos, como temperatura, pressão ou nível, geralmente usando sinais industriais como 0–10V ou 4–20mA, que são mais resistentes a ruídos. Ou seja: o CLP é mais robusto e preciso para ambientes industriais, enquanto o Arduino é mais simples e usado em projetos educacionais ou protótipos.
+            </p>
+          </div>
+        </div>
+      
+        <div class="card">
+          <img src="../img/CLP1.jpg" alt="Entrada digital Arduino">
+          <div class="secao_conteudo">
+            <h3>Entrada Digital</h3>
+            <p>
+              A entrada digital no CLP identifica apenas dois estados: ligado (1) ou desligado (0), sendo usada em sensores industriais, botões e sistemas de automação. Ou seja: o CLP suporta sinais industriais com mais segurança e confiabilidade, enquanto o Arduino trabalha com níveis mais simples e sensíveis, ideais para projetos menores.
+            </p>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+    
+    <section class="secao2x2">
+      <h2 class="titulo_secao">Saída Analógica no Arduíno e CLP</h2>
+      <div class="grid_secao">
+        <div class="card">
+          <img src="../img/ardu2.jpg" alt="">
+          <div class="secao_conteudo">
+            <h3>Arduíno</h3>
+            <p>
+              A saída analógica é simulada por PWM (Modulação por Largura de Pulso), variando a intensidade do sinal entre 0 e 255. Isso permite controlar dispositivos como LEDs e motores ajustando sua potência de forma gradual.
+            </p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <img src="../img/CLP4.webp" alt="">
+          <div class="secao_conteudo">
+            <h3>CLP</h3>
+            <p>
+              No CLP, a saída analógica gera sinais contínuos reais, como 0–10V ou 4–20mA, usados para controlar com precisão equipamentos industriais, como válvulas e inversores de frequência.
+            </p>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+    
+    
+    <section class="secaoTextoEsquerda">
+      <div class="secao_conteudo">
+        <h2>Ponte de Wheatstone</h2>
+        <p>
+          A ponte de Wheatstone é um circuito elétrico usado para medir resistências com alta precisão, comparando valores em um arranjo de quatro resistores. Ela funciona como uma “balança elétrica”: quando os resistores estão em equilíbrio, não há diferença de tensão entre dois pontos do circuito. Se houver variação em um deles (por exemplo, um sensor), aparece uma tensão que pode ser medida.
+        </p>
+      </div>
+      
+      <div class="secao_imagem">
+        <img src="../img/wheatstoneformula.png" alt="">
+      </div>
+      
+    </section>
+    
+    <section class="secao_imagens">
+      <div class="grid_imagens">
+        <img src="../img/whatstone.png">
+        <img src="../img/2.png" alt="">
+        <img src="../img/3.png" alt="">
+      </div>
+    </section>
+    
+    <section class="secaoTextoEsquerda">
+      <!-- secao padrao 2 -->
+      <div class="secao_conteudo">
+        <h2>O que é o Multímetro?</h2>
+        <p>
+          O multímetro é um instrumento de medição elétrica utilizado para verificar grandezas como tensão (voltagem), corrente e resistência em circuitos. Ele pode ser analógico ou digital e é essencial para identificar falhas, testar componentes e garantir o funcionamento correto de sistemas elétricos e eletrônicos, sendo amplamente usado tanto em manutenção quanto em projetos.
+        </p>
+      </div>
+      
+      <div class="secao_imagem">
+        <img src="../img/multimetro2.avif" alt="">
+      </div>
+      
+    </section>
+    
+    <section class="secaoDoisTextos">
+      <div class="grid_textos">
+        
+        <div class="bloco_texto">
+          <h2>O que é medida de continuidade?</h2>
+          <p>
+            É um teste feito com multímetro para verificar se existe passagem de corrente entre dois pontos de um circuito. Se houver continuidade, significa que o circuito está fechado; se não houver, indica interrupção, como fio rompido ou mau contato.
+          </p>
+        </div>
+        
+        <div class="bloco_texto">
+          <h2>O que é dimerização? 
+          </h2>
+          <p>
+            É o controle da intensidade de um dispositivo elétrico, geralmente luz, ajustando a quantidade de energia fornecida. Isso permite aumentar ou diminuir o brilho de lâmpadas ou a potência de equipamentos de forma gradual.
+          </p>
+        </div>
+        
+      </div>
+    </section>
+    
+    <section class="secao_duasImagens">
+      <div class="grid_duasImagens">
+        <img src="../img/teste.jpg" alt="">
+        <img src="../img/semnome.png" alt="">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+
+  </footer>
+</body>
+</html>

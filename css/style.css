@@ -1,0 +1,487 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+  }
+  
+  body {
+    background: #f5f5f5;
+  }
+
+  /* Barra de navegação */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background: white;
+  }
+  
+  .navbar nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .logo {
+    font-weight: bold;
+    font-size: 20px;
+  }
+  
+  /* Seção Inicial */
+
+  .secao_inicial {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+
+  }
+
+  .video-bg {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.7);      
+  }
+  
+  .video-bg video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1;
+  }
+
+  .video-bg h2 {
+    margin: 0 auto;
+    color: white;
+    font-size: 48px;
+    text-align: center;
+    z-index: 1;
+  }
+  
+  .secao_quatrocards{
+    padding: 60px 20px;
+    background: #f6f6f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  justify-content: center; 
+  }
+  
+  .titulo_secao4cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .titulo_secao4cards h2 {
+    max-width: 700px;
+    font-size: 32px;
+  }
+  
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1600px; 
+    height: auto; 
+    width: 100%;
+  }
+
+  .card {
+    padding: 10px;
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+  }
+  
+  .card h3 {
+    font-size: 18px;
+  }
+  
+  .card p {
+    text-align: justify;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .card a {
+    font-size: 14px;
+    color: black;
+    text-decoration: underline;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    border-radius: 12px;
+    margin-top: auto;
+  }
+  
+  /* #menor{
+    width: 600px;
+    height: auto;
+  } */
+
+
+  /* Seção Única */
+  /* p.s: ela é única pois a foto e texto são enxutos. */
+
+  .secao_unica {
+    max-width: 1200px;  
+    margin: 0 auto;      
+    padding: 60px 20px; 
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+  }
+  
+  .image img {
+    width: 300px;
+    border-radius: 16px;
+  }
+
+  .content {
+    max-width: 700px;
+  }
+  
+  .content h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+  
+  .content p {
+    color: #555;
+    margin-bottom: 20px;
+  }
+  /* Seção com botão */
+
+  .secao_botao {
+    max-width: 1500px;
+    margin: 0 auto;
+    gap: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f5f5;
+    padding: 2rem;
+  }
+  
+  .btn_secao {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+  }
+  
+  /* Seção texto na direita */
+  .secaoTextoDireita{
+    width: 100%;
+    min-height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 80px 10%;
+    background: #ffffff;
+  }
+  
+  .secao_imagem {
+    flex: 1;
+  }
+  
+  .secao_imagem img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+  
+  .secao_conteudo {
+    max-width: 700px;
+    padding: 30px;
+    margin: 0 auto;
+    flex: 1;
+  }
+  
+  .secao_conteudo h2 {
+    font-size: 30px;
+    line-height: 1.2;
+    color: #111;
+   
+  }
+  
+  .secao_conteudo p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+    
+  }
+  
+  /* Seção 2 fotos 2 imagens */
+  .secao2x2{
+    padding: 80px 10%;
+    text-align: center;
+  }
+  
+  .titulo_secao {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #111;
+  }
+  
+  .grid_secao {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+  
+    /* Seção texto esquerda */
+  .secaoTextoEsquerda {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 80px 10%;
+    background: #ffffff;
+  }
+
+  .escala_box {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f7f7f7;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: bold;
+  }
+
+  /* Seção 3 imagens */
+  .secao_imagens {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 10%;
+    background: #f7f7f7;
+  }
+  
+  .grid_imagens {
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
+    gap: 100px;
+  }
+  .grid_imagens2 {
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
+    gap: 100px;
+  }
+  
+  .grid_imagens img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+  }
+  .grid_imagens2 img {
+
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+  }
+
+  /* Seção 2 textos */
+  
+  .secaoDoisTextos {
+    padding: 80px 10%;
+    background: #f7f7f7;
+  }
+  
+  .grid_textos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+  }
+  
+  .bloco_texto {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  }
+  
+  .bloco_texto h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #111;
+  }
+  
+  .bloco_texto p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+  }
+  
+  /* Duas imagens */
+
+  .secao_duasImagens {
+    padding: 60px 10%;
+    background: #ffffff;
+  }
+  
+  .grid_duasImagens {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  .grid_duasImagens img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+  }
+
+  .secaoUmTexto {
+    padding: 30px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .secao-termopares {
+    padding: 60px 10%;
+    background-color: #f8f8f8;
+  }
+  
+  .titulo-termopares {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #222;
+  }
+  
+  .grade-termopares {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .cartao-termopar {
+    width: 300px;
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+  }
+  
+  .imagem-termopar {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .conteudo-termopar {
+    padding: 20px;
+  }
+  
+  .nome-termopar {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #111;
+  }
+  
+  .texto-termopar {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+  }
+  
+  .secao-textos {
+    padding: 40px;
+    background: #f5f5f5;
+  }
+  
+  .imageSolo{
+    flex-direction: column;
+    margin: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .imageSolo img{
+    width: 700px;
+    height: auto;
+
+  }
+
+  .imageSolo p{
+margin-top: 30px;
+font-weight: bold;
+  }
+
+  .secao_videos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 10%;
+  }
+  
+  .videosLa{
+    display: flex;
+    gap: 50px;
+  }
+  .secao_videos video {
+    width: 250px;        /* largura do vídeo */
+    height: 450px;       /* deixa vertical */
+    object-fit: cover;
+    border-radius: 15px;
+  }
+
+  .back{
+   font-weight: bolder;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+   
+  }

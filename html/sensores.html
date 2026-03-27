@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/prog.js"defer></script>
+    <title>Sensores</title>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">PSI</div>
+  <nav>
+    <a href="../index.html">Início</a>
+    <a href="./eletroeletronicos.html">Eletroeletrônicos</a>
+    <a href="./sensores.html">Sensores</a>
+    <a href="./grandezas.html">Grandezas Físicas</a>
+  </nav>
+
+</header>
+
+<section class="video-bg">
+  <div class="secao_inicial">
+          <video autoplay muted loop>
+            <source src="../video/fundo.mp4">
+          </video>
+          <h2>Sensores</h2>
+    </div>
+  </section>
+
+<section class="secaoUmTexto">
+    <div class="secao_conteudo">
+      <h2>O que são sensores?</h2>
+      <p>
+        Sensores são dispositivos capazes de detectar mudanças no ambiente, como temperatura,
+        luz, movimento ou pressão, e transformar essas informações em sinais elétricos que
+        podem ser interpretados por sistemas eletrônicos. Eles são essenciais na automação,
+        permitindo que máquinas e dispositivos reajam de forma inteligente às condições ao seu redor.
+      </p>
+    </div>
+  </section>
+  
+  <section class="secao_quatrocards">
+    
+    <div class="titulo_secao4cards">
+      <h2>
+        Tipos de sensores de temperatura analógicos
+      </h2>
+    </div>
+    
+    <div class="cards">
+      
+      <div class="card">
+
+        <h3>Termistor (NTC/PTC)</h3>
+        <p>
+          O termistor é um sensor de temperatura que funciona com base na variação da resistência elétrica. Existem dois tipos principais: o NTC, cuja resistência diminui quando a temperatura aumenta, e o PTC, cuja resistência aumenta com a elevação da temperatura. É muito utilizado por ser simples e de baixo custo.
+        </p>
+        
+        <img src="../img/termistor.jpg">
+      </div>
+      
+      <div class="card">
+        <h3>RTD (Resistance Temperature Detector)</h3>
+        <p>
+          O RTD (Detector de Temperatura por Resistência) utiliza materiais metálicos, geralmente platina, cuja resistência varia de forma precisa conforme a temperatura. Ele é conhecido por sua alta precisão e estabilidade, sendo amplamente aplicado em processos industriais.
+        </p>
+        
+        <img src="../img/rtd.png">
+      </div>
+      
+      <div class="card">
+
+        <h3>Termopar</h3>
+        <p>
+          O termopar é um sensor que gera uma pequena tensão elétrica quando há diferença de temperatura entre dois metais diferentes. Ele é bastante resistente e ideal para medir temperaturas muito altas, sendo comum em fornos e ambientes industriais extremos.
+        </p>
+        
+        <img src="../img/termopar.jpg">
+      </div>
+      
+      <div class="card highlight">
+ 
+        <h3>Sensores analógicos integrados</h3>
+        <p>
+          Os sensores analógicos integrados, como o LM35, fornecem uma saída em tensão diretamente proporcional à temperatura. Isso facilita a leitura por sistemas eletrônicos, como microcontroladores, sendo muito utilizados em projetos com Arduino e aplicações educacionais.
+        </p>
+        
+        <img src="../img/sensorExemplo.webp">
+      </div>
+      
+    </div>
+  </section>
+
+  
+  <!-- secao padrao -->
+  <section class="secaoTextoDireita">
+    <div class="secao_imagem">
+      <img src="../img/ntc.png" alt="">
+    </div>
+    
+    <div class="secao_conteudo">
+      <h2>Sobre o Sensor NTC</h2>
+      <p>
+        O sensor NTC (Negative Temperature Coefficient) é um tipo de termistor cuja resistência elétrica diminui conforme a temperatura aumenta. Ele é amplamente utilizado para medir temperatura em circuitos eletrônicos devido ao seu baixo custo, boa sensibilidade e resposta rápida.
+      </p>
+    </div>
+  </section>
+  
+  <section class="secaoTextoEsquerda">
+    
+    <!-- secao padrao 2 -->
+    <div class="secao_conteudo">
+      <h2>Sensor Termopar Tipo K</h2>
+      <p>
+        O termopar tipo K é um sensor de temperatura formado por dois metais diferentes (cromel e alumel) unidos em uma ponta. Quando essa junção é aquecida ou resfriada, gera uma pequena tensão elétrica (efeito Seebeck), que pode ser medida e convertida em temperatura. Ele é muito utilizado por ser resistente, barato e capaz de medir temperaturas altas, aproximadamente de -200 °C até 1260 °C, sendo comum em aplicações industriais como fornos e motores.
+      </p>
+      
+      
+    </div>
+    
+    <div class="secao_imagem">
+      <img src="../img/termopartipok.png" alt="">
+    </div>
+    
+  </section>
+  
+  <section class="secao-termopares">
+    <h2 class="titulo-termopares">Outro Tipos de Termopares</h2>
+    
+    <div class="grade-termopares">
+      
+      <div class="cartao-termopar">
+        <img src="../img/termoparJ.webp" alt="" class="imagem-termopar">
+        <div class="conteudo-termopar">
+          <h3 class="nome-termopar">Tipo J</h3>
+          <p class="texto-termopar">
+            Com ferro e constantan, funciona bem em temperaturas moderadas
+            (até ~750 °C), mas oxida facilmente, sendo mais usado em ambientes controlados.
+          </p>
+        </div>
+      </div>
+      
+      <div class="cartao-termopar">
+        <img src="../img/termoparT.jpg" alt="" class="imagem-termopar">
+        <div class="conteudo-termopar">
+          <h3 class="nome-termopar">Tipo T</h3>
+          <p class="texto-termopar">
+            Formado por cobre e constantan, é ideal para baixas temperaturas
+            (até cerca de -200 °C), com boa precisão em aplicações laboratoriais.
+          </p>
+        </div>
+      </div>
+      
+      <div class="cartao-termopar">
+        <img src="../img/termoE.png" alt="" class="imagem-termopar">
+        <div class="conteudo-termopar">
+          <h3 class="nome-termopar">Tipo E</h3>
+          <p class="texto-termopar">
+            Feito de cromel e constantan, gera uma tensão maior que os outros,
+            oferecendo alta sensibilidade, sendo útil quando se precisa de medições mais precisas.
+          </p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="secaoUmTexto">
+      <div class="secao_conteudo">
+        <h2>Como selecionar o sensor?</h2>
+        <p>
+          Selecionar um sensor de temperatura envolve principalmente analisar a escala de temperatura em que ele vai operar. Cada sensor funciona melhor dentro de uma faixa específica, então é essencial escolher um que suporte os valores mínimos e máximos do seu sistema sem perder precisão ou danificar.
+        </p>
+      </div>
+    </section>
+
+    <div class="imageSolo">
+      <img src="../img/escala.jpg">
+      <p>Escala de sensores</p>
+    </div>
+</body>
+</html>
